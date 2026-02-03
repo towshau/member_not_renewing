@@ -106,3 +106,4 @@ flowchart TB
 - **After insert:** The new row is sent to the n8n webhook for downstream workflows.
 
 For schema details (all columns and types), query `information_schema.columns` for `member_not_renewing` in your database.
+# member_not_renewing
